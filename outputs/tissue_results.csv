@@ -1,0 +1,6 @@
+volume_id,tissue,voxels,pct
+0,Air / Background,1516963,72.33
+0,Lung,19037,0.91
+0,Fat,48,0.0
+0,Soft Tissue,538288,25.67
+0,Bone,22816,1.09
